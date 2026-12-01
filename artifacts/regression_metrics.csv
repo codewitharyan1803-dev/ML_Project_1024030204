@@ -1,0 +1,8 @@
+Model,RMSE,MAE,Correlation,R2
+Simple Linear Regression,2.9185,2.2988,0.9792,0.9578
+Multiple Linear Regression,2.9207,2.2996,0.9794,0.9577
+Ridge Regression (L2),2.9315,2.3158,0.9792,0.9574
+Lasso Regression (L1),2.9515,2.333,0.9795,0.9568
+Polynomial Regression (Deg 2),3.0944,2.4358,0.9779,0.9525
+ANN (MLP - ReLU),3.2292,2.5511,0.9765,0.9483
+ANN (MLP - Tanh),6.9268,5.0771,0.9657,0.7622
